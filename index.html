@@ -52,17 +52,31 @@
         <li><strong>OpenWeatherMap</strong> per alcuni layer meteo opzionali sulla mappa.</li>
         <li><strong>OpenStreetMap e provider di tile</strong> per mappe e tile.</li>
         <li><strong>Nominatim e Android Geocoder</strong> per ricerca luoghi e geocodifica.</li>
-        <li><strong>OpenRouteService, OSRM, TomTom e Transitous</strong> per routing, traffico, incidenti o trasporto pubblico.</li>
+        <li><strong>OpenRouteService, OSRM, BRouter, TomTom e Transitous</strong> per routing, traffico, incidenti o trasporto pubblico.</li>
         <li><strong>Avalanche.report</strong> per bollettini valanghe nelle aree supportate.</li>
         <li><strong>Mapbox</strong> per la vista 3D opzionale.</li>
         <li><strong>OpenStreetMap OAuth</strong> se scegli di collegare un account OSM esistente.</li>
+        <li><strong>Supabase</strong> ospita il servizio di posizione live (vedi sotto), solo se la attivi.</li>
+        <li><strong>Strava</strong> se scegli di caricare una traccia: l’accesso e l’invio avvengono sul sito di Strava.</li>
+        <li><strong>Hugging Face</strong> se scegli di scaricare il modello dell’assistente IA. Le domande e le risposte dell’assistente restano sul dispositivo.</li>
+        <li><strong>Overpass API</strong> per sentieri, rifugi e altri punti di interesse nell’area visualizzata.</li>
+        <li><strong>OpenTopoMap, Waymarked Trails, OpenSnowMap, OpenSeaMap, MeMoMaps, Google</strong> e altri fornitori di mappe, quando usi i rispettivi livelli.</li>
+        <li><strong>Amazon Web Services</strong> per le mappe aperte delle quote del terreno.</li>
+        <li><strong>EUMETSAT, Protezione Civile, EAWS</strong> per immagini satellitari, allerte ufficiali e dati sulle valanghe.</li>
+        <li><strong>Windy, F4map, Wikipedia</strong> quando apri le relative pagine dentro l’app.</li>
+        <li><strong>Google Play</strong> per posizione, aggiornamenti e recensioni dell’app.</li>
       </ul>
+      <p>Come per ogni connessione a Internet, questi servizi ricevono l’indirizzo IP del dispositivo. Quelli legati a un luogo ricevono anche le coordinate o l’area di mappa richiesta.</p>
+      <h3>Posizione live</h3>
+      <p>La posizione live è facoltativa e parte solo se la attivi. Mentre è attiva, l’app invia al servizio di HikePRO ospitato su Supabase, nell’Unione Europea, il nome che hai scelto, la posizione, la quota, la velocità e il percorso recente (fino a 300 punti). <strong>Chiunque abbia il link può vedere questi dati.</strong> Quando interrompi la condivisione, l’app chiede al servizio di eliminarli. Se la condivisione non viene interrotta, per esempio perché il telefono si spegne, il link smette di mostrare la posizione 24 ore dopo l’ultimo invio, ma i dati possono restare sul server: puoi chiederne l’eliminazione ai contatti indicati sotto.</p>
+      <h3>Foto e note</h3>
+      <p>Dalla versione 16.0 puoi salvare foto e note con la loro posizione. Restano sul dispositivo e HikePRO non le invia a nessun servizio, salvo quando sei tu a condividerle o a esportare un backup.</p>
 
       <h3>Crittografia in transito</h3>
       <p>Le comunicazioni di rete effettuate dall’app verso i servizi utilizzati avvengono tramite connessioni cifrate in transito.</p>
 
       <h3>Conservazione dei dati</h3>
-      <p>Una parte dei dati viene conservata localmente sul dispositivo per abilitare funzionalità come mappe offline, preferiti, tracce, cache meteo e notifiche.</p>
+      <p>Una parte dei dati viene conservata localmente sul dispositivo per abilitare funzionalità come mappe offline, preferiti, tracce, cache meteo e notifiche. Se il backup di Android è attivo, una copia di questi dati (escluse le foto) può essere salvata nel tuo account Google.</p>
 
       <h3>Richiesta di eliminazione dei dati</h3>
       <p>Gli utenti possono richiedere l’eliminazione dei dati associati all’uso di HikePRO scrivendo a <a href="mailto:franks90k@gmail.com">franks90k@gmail.com</a> con oggetto <code>Richiesta eliminazione dati - HikePRO</code>.</p>
@@ -101,17 +115,31 @@
         <li><strong>OpenWeatherMap</strong> for optional weather map overlays.</li>
         <li><strong>OpenStreetMap and tile providers</strong> for maps and tiles.</li>
         <li><strong>Nominatim and Android Geocoder</strong> for place search and geocoding.</li>
-        <li><strong>OpenRouteService, OSRM, TomTom, and Transitous</strong> for routing, traffic, incidents, or transit.</li>
+        <li><strong>OpenRouteService, OSRM, BRouter, TomTom, and Transitous</strong> for routing, traffic, incidents, or transit.</li>
         <li><strong>Avalanche.report</strong> for avalanche bulletins in supported regions.</li>
         <li><strong>Mapbox</strong> for the optional 3D view.</li>
         <li><strong>OpenStreetMap OAuth</strong> if you choose to connect an existing OSM account.</li>
+        <li><strong>Supabase</strong> hosts the live location service (see below), only if you turn it on.</li>
+        <li><strong>Strava</strong> if you choose to upload a track: sign-in and upload take place on Strava’s website.</li>
+        <li><strong>Hugging Face</strong> if you choose to download the AI assistant model. Questions and answers of the assistant stay on the device.</li>
+        <li><strong>Overpass API</strong> for trails, huts and other points of interest in the displayed area.</li>
+        <li><strong>OpenTopoMap, Waymarked Trails, OpenSnowMap, OpenSeaMap, MeMoMaps, Google</strong> and other map providers, when you use their layers.</li>
+        <li><strong>Amazon Web Services</strong> for open terrain elevation maps.</li>
+        <li><strong>EUMETSAT, Italian Civil Protection, EAWS</strong> for satellite images, official alerts and avalanche data.</li>
+        <li><strong>Windy, F4map, Wikipedia</strong> when you open their pages inside the app.</li>
+        <li><strong>Google Play</strong> for location, app updates and reviews.</li>
       </ul>
+      <p>As with any Internet connection, these services receive the device’s IP address. Those tied to a place also receive the requested coordinates or map area.</p>
+      <h3>Live location</h3>
+      <p>Live location is optional and starts only if you turn it on. While active, the app sends to the HikePRO service hosted on Supabase, in the European Union, the name you chose, your position, elevation, speed and recent path (up to 300 points). <strong>Anyone with the link can see this data.</strong> When you stop sharing, the app asks the service to delete it. If sharing is not stopped, for example because the phone switches off, the link stops showing the position 24 hours after the last update, but the data may remain on the server: you can request its deletion using the contacts below.</p>
+      <h3>Photos and notes</h3>
+      <p>From version 16.0 you can save photos and notes with their position. They stay on the device and HikePRO does not send them to any service, except when you share them or export a backup yourself.</p>
 
       <h3>Encryption in transit</h3>
       <p>Network communications performed by the app with the services it uses are transmitted through encrypted connections in transit.</p>
 
       <h3>Data retention</h3>
-      <p>Some data is stored locally on the device to enable features such as offline maps, favorites, tracks, weather cache, and notifications.</p>
+      <p>Some data is stored locally on the device to enable features such as offline maps, favorites, tracks, weather cache, and notifications. If Android backup is on, a copy of this data (excluding photos) may be saved in your Google account.</p>
 
       <h3>Data deletion request</h3>
       <p>Users can request deletion of data associated with their use of HikePRO by emailing <a href="mailto:franks90k@gmail.com">franks90k@gmail.com</a> with the subject <code>Data deletion request - HikePRO</code>.</p>
