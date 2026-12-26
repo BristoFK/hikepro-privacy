@@ -50,7 +50,9 @@
       <ul>
         <li><strong>Open-Meteo</strong> per meteo e qualità dell’aria.</li>
         <li><strong>MET Norway</strong> (Istituto meteorologico norvegese), dalla versione 16.0, per le previsioni di riserva quando Open-Meteo non è disponibile: riceve le coordinate del luogo richiesto, con la sua quota, e l’indirizzo IP del dispositivo.</li>
-        <li><strong>OpenWeatherMap</strong> per alcuni layer meteo opzionali sulla mappa.</li>
+        <li><strong>OpenWeatherMap</strong>, solo fino alla versione 15, per alcuni layer meteo opzionali sulla mappa.</li>
+        <li><strong>DWD, NOAA, ECMWF/Copernicus (CAMS e Marine) ed EUMETSAT</strong>, dalla versione 16.0, quando attivi un livello meteo sulla mappa: ricevono l’area visualizzata oppure, nel caso di DWD, solo la richiesta di file validi per un’intera regione.</li>
+        <li><strong>geo.admin.ch (Svizzera), dipul (Germania), IGN (Francia)</strong> e Overpass API, dalla versione 16.0, quando apri la sezione per il volo con il drone: ricevono il punto scelto e l’area di mappa. NOAA fornisce anche l’indice di attività geomagnetica, senza ricevere la posizione.</li>
         <li><strong>OpenStreetMap e provider di tile</strong> per mappe e tile.</li>
         <li><strong>Nominatim e Android Geocoder</strong> per ricerca luoghi e geocodifica.</li>
         <li><strong>OpenRouteService, OSRM, BRouter, TomTom e Transitous</strong> per routing, traffico, incidenti o trasporto pubblico.</li>
@@ -66,7 +68,7 @@
         <li><strong>OpenTopoMap, Waymarked Trails, OpenSnowMap, OpenSeaMap, MeMoMaps, Google</strong> e altri fornitori di mappe, quando usi i rispettivi livelli.</li>
         <li><strong>Amazon Web Services</strong> per le mappe aperte delle quote del terreno.</li>
         <li><strong>EUMETSAT, Protezione Civile, EAWS</strong> per immagini satellitari, allerte ufficiali e dati sulle valanghe.</li>
-        <li><strong>Windy, F4map, Wikipedia</strong> quando apri le relative pagine dentro l’app.</li>
+        <li><strong>Windy, F4map, Wikipedia</strong> quando apri le relative pagine. Dalla versione 16.0 Windy si apre nel browser, al centro della mappa.</li>
         <li><strong>Google Play</strong> per posizione, aggiornamenti e recensioni dell’app.</li>
       </ul>
       <p>Come per ogni connessione a Internet, questi servizi ricevono l’indirizzo IP del dispositivo. Quelli legati a un luogo ricevono anche le coordinate o l’area di mappa richiesta.</p>
@@ -116,7 +118,9 @@
       <ul>
         <li><strong>Open-Meteo</strong> for weather and air quality.</li>
         <li><strong>MET Norway</strong> (Norwegian Meteorological Institute), from version 16.0, for backup forecasts when Open-Meteo is unavailable: it receives the coordinates of the requested place, with its elevation, and the device’s IP address.</li>
-        <li><strong>OpenWeatherMap</strong> for optional weather map overlays.</li>
+        <li><strong>OpenWeatherMap</strong>, only up to version 15, for optional weather map overlays.</li>
+        <li><strong>DWD, NOAA, ECMWF/Copernicus (CAMS and Marine) and EUMETSAT</strong>, from version 16.0, when you turn on a weather layer on the map: they receive the displayed area or, in the case of DWD, only a request for files covering a whole region.</li>
+        <li><strong>geo.admin.ch (Switzerland), dipul (Germany), IGN (France)</strong> and Overpass API, from version 16.0, when you open the drone flying section: they receive the chosen point and the map area. NOAA also provides the geomagnetic activity index, without receiving your position.</li>
         <li><strong>OpenStreetMap and tile providers</strong> for maps and tiles.</li>
         <li><strong>Nominatim and Android Geocoder</strong> for place search and geocoding.</li>
         <li><strong>OpenRouteService, OSRM, BRouter, TomTom, and Transitous</strong> for routing, traffic, incidents, or transit.</li>
@@ -132,7 +136,7 @@
         <li><strong>OpenTopoMap, Waymarked Trails, OpenSnowMap, OpenSeaMap, MeMoMaps, Google</strong> and other map providers, when you use their layers.</li>
         <li><strong>Amazon Web Services</strong> for open terrain elevation maps.</li>
         <li><strong>EUMETSAT, Italian Civil Protection, EAWS</strong> for satellite images, official alerts and avalanche data.</li>
-        <li><strong>Windy, F4map, Wikipedia</strong> when you open their pages inside the app.</li>
+        <li><strong>Windy, F4map, Wikipedia</strong> when you open their pages. From version 16.0 Windy opens in your browser, at the centre of the map.</li>
         <li><strong>Google Play</strong> for location, app updates and reviews.</li>
       </ul>
       <p>As with any Internet connection, these services receive the device’s IP address. Those tied to a place also receive the requested coordinates or map area.</p>
