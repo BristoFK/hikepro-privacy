@@ -25,7 +25,7 @@
 <body>
   <header>
     <h1>Norme sulla Privacy / Privacy Policy - HikePRO</h1>
-    <p class="subtitle"><span class="updated">Ultimo aggiornamento / Last updated:</span> 26 dicembre 2026 / 26 December 2026</p>
+    <p class="subtitle"><span class="updated">Ultimo aggiornamento / Last updated:</span> 29 dicembre 2026 / 29 December 2026</p>
   </header>
 
   <main>
@@ -39,7 +39,7 @@
         <li><strong>Dati inseriti dall’utente</strong>: come ricerche, coordinate, preferiti, tracce e mappe offline.</li>
         <li><strong>Dati tecnici e dati memorizzati localmente</strong>: usati per far funzionare l’app, incluse cache, impostazioni, ultima posizione utile e dati necessari alle funzionalità richieste.</li>
         <li><strong>Dati di autenticazione opzionali</strong>: se colleghi un account OpenStreetMap, l’app può memorizzare localmente token di sessione e nome utente per funzioni opzionali di upload.</li>
-        <li><strong>Fotocamera</strong>, facoltativa: nella vista AR le immagini sono solo mostrate sullo schermo, mai salvate né inviate. Le foto che aggiungi alle note restano sul telefono. Le foto e le misure del rilievo accessibilità passano all'app Un Parco per Me, sullo stesso telefono, solo se lo chiedi tu.</li>
+        <li><strong>Fotocamera</strong>, facoltativa: nella vista AR e nella vista del cielo le immagini sono solo mostrate sullo schermo, mai salvate né inviate. Le foto che aggiungi alle note restano sul telefono. Le foto e le misure del rilievo accessibilità passano all'app Un Parco per Me, sullo stesso telefono, solo se lo chiedi tu.</li>
       </ul>
 
       <h3>Finalità</h3>
@@ -54,6 +54,8 @@
         <li><strong>DWD, NOAA, ECMWF/Copernicus (CAMS e Marine) ed EUMETSAT</strong>, dalla versione 16.0, quando attivi un livello meteo sulla mappa: ricevono l’area visualizzata oppure, nel caso di DWD, solo la richiesta di file validi per un’intera regione.</li>
         <li><strong>Stazioni e allerte meteo</strong>, dalla versione 16.0, per correggere le previsioni con le misure vicine e mostrare le allerte: ItaliaMeteo (MeteoHub) riceve un’area di circa 40 km; GeoSphere Austria i codici delle stazioni e, per le allerte, il punto arrotondato a circa 1 km; Bright Sky (dati DWD) il punto arrotondato a circa 1 km; MeteoSvizzera e MeteoAlarm solo la richiesta di file nazionali. Tutti ricevono l’indirizzo IP del dispositivo.</li>
         <li><strong>geo.admin.ch (Svizzera), dipul (Germania), IGN (Francia)</strong> e Overpass API, dalla versione 16.0, quando apri la sezione per il volo con il drone: ricevono il punto scelto e l’area di mappa. NOAA fornisce anche l’indice di attività geomagnetica, senza ricevere la posizione.</li>
+        <li><strong>adsb.lol, Open Glider Network e Open Waters AIS</strong>, dalla versione 16.5, per velivoli e barche in diretta: solo se accendi il livello “Velivoli e barche in diretta”, apri la sezione per il volo con il drone o attivi gli avvisi durante il volo. Ricevono l’area attorno alla tua posizione o al centro della mappa, con le coordinate arrotondate a circa 1 km. Durante gli avvisi le richieste continuano, con una notifica sempre visibile, anche se usi un’altra app: si fermano quando le interrompi e comunque dopo 3 ore. Tutti ricevono l’indirizzo IP del dispositivo.</li>
+        <li><strong>Un Parco per Me</strong>, dalla versione 16.0, quando apri il rilievo accessibilità: l’app scarica dal suo catalogo, ospitato su Supabase, l’elenco dei filtri, senza inviare la posizione né le misure.</li>
         <li><strong>OpenStreetMap e provider di tile</strong> per mappe e tile.</li>
         <li><strong>Nominatim e Android Geocoder</strong> per ricerca luoghi e geocodifica.</li>
         <li><strong>OpenRouteService, OSRM, BRouter, TomTom e Transitous</strong> per routing, traffico, incidenti o trasporto pubblico.</li>
@@ -77,6 +79,7 @@
       <p>La posizione live è facoltativa e parte solo se la attivi. Mentre è attiva, l’app invia al servizio di HikePRO ospitato su Supabase, nell’Unione Europea, il nome che hai scelto, la posizione, la quota, la velocità e il percorso recente (fino a 300 punti). <strong>Chiunque abbia il link può vedere questi dati.</strong> Quando interrompi la condivisione, l’app chiede al servizio di eliminarli. Se la condivisione non viene interrotta, per esempio perché il telefono si spegne, il link smette di mostrare la posizione 24 ore dopo l’ultimo invio e i dati vengono eliminati automaticamente, di norma entro l’ora successiva. Chi apre il link carica una pagina ospitata su GitHub Pages, una libreria da unpkg e le mappe di OpenStreetMap.</p>
       <h3>Foto e note</h3>
       <p>Dalla versione 16.0 puoi salvare foto e note con la loro posizione. Restano sul dispositivo e HikePRO non le invia a nessun servizio, salvo quando sei tu a condividerle o a esportare un backup.</p>
+      <p>Dalla versione 16.5 puoi modificare foto e video con l’editor: tutto avviene sul telefono e nessun file viene inviato.</p>
 
       <h3>Crittografia in transito</h3>
       <p>Le comunicazioni di rete effettuate dall’app verso i servizi utilizzati avvengono tramite connessioni cifrate in transito.</p>
@@ -108,7 +111,7 @@
         <li><strong>User-provided data</strong>: such as searches, coordinates, favorites, tracks, and offline maps.</li>
         <li><strong>Technical and locally stored data</strong>: used to operate the app, including cache, settings, last useful location, and data required for requested features.</li>
         <li><strong>Optional authentication data</strong>: if you connect an OpenStreetMap account, the app may store your username and session token locally for optional upload features.</li>
-        <li><strong>Camera</strong>, optional: in the AR view the pictures are only shown on the screen, never saved or sent. Photos you add to notes stay on your phone. Photos and measurements of the accessibility survey are handed to the Un Parco per Me app, on the same phone, only when you ask.</li>
+        <li><strong>Camera</strong>, optional: in the AR view and the sky view the pictures are only shown on the screen, never saved or sent. Photos you add to notes stay on your phone. Photos and measurements of the accessibility survey are handed to the Un Parco per Me app, on the same phone, only when you ask.</li>
       </ul>
 
       <h3>Purpose</h3>
@@ -123,6 +126,8 @@
         <li><strong>DWD, NOAA, ECMWF/Copernicus (CAMS and Marine) and EUMETSAT</strong>, from version 16.0, when you turn on a weather layer on the map: they receive the displayed area or, in the case of DWD, only a request for files covering a whole region.</li>
         <li><strong>Weather stations and alerts</strong>, from version 16.0, to correct the forecast with nearby measurements and show alerts: ItaliaMeteo (MeteoHub) receives an area of about 40 km; GeoSphere Austria receives station codes and, for alerts, the point rounded to about 1 km; Bright Sky (DWD data) receives the point rounded to about 1 km; MeteoSwiss and MeteoAlarm receive only requests for national files. All of them receive the device’s IP address.</li>
         <li><strong>geo.admin.ch (Switzerland), dipul (Germany), IGN (France)</strong> and Overpass API, from version 16.0, when you open the drone flying section: they receive the chosen point and the map area. NOAA also provides the geomagnetic activity index, without receiving your position.</li>
+        <li><strong>adsb.lol, Open Glider Network and Open Waters AIS</strong>, from version 16.5, for live aircraft and boats: only if you turn on the “Live aircraft and boats” layer, open the drone flying section or turn on the warnings during a flight. They receive the area around your position or the centre of the map, with coordinates rounded to about 1 km. During the warnings the requests continue, with a notification always visible, even while you use another app: they stop when you end them and in any case after 3 hours. All of them receive the device’s IP address.</li>
+        <li><strong>Un Parco per Me</strong>, from version 16.0, when you open the accessibility survey: the app downloads the list of filters from its catalogue, hosted on Supabase, without sending your position or the measurements.</li>
         <li><strong>OpenStreetMap and tile providers</strong> for maps and tiles.</li>
         <li><strong>Nominatim and Android Geocoder</strong> for place search and geocoding.</li>
         <li><strong>OpenRouteService, OSRM, BRouter, TomTom, and Transitous</strong> for routing, traffic, incidents, or transit.</li>
@@ -146,6 +151,7 @@
       <p>Live location is optional and starts only if you turn it on. While active, the app sends to the HikePRO service hosted on Supabase, in the European Union, the name you chose, your position, elevation, speed and recent path (up to 300 points). <strong>Anyone with the link can see this data.</strong> When you stop sharing, the app asks the service to delete it. If sharing is not stopped, for example because the phone switches off, the link stops showing the position 24 hours after the last update and the data is deleted automatically, normally within the following hour. Whoever opens the link loads a page hosted on GitHub Pages, a library from unpkg and OpenStreetMap maps.</p>
       <h3>Photos and notes</h3>
       <p>From version 16.0 you can save photos and notes with their position. They stay on the device and HikePRO does not send them to any service, except when you share them or export a backup yourself.</p>
+      <p>From version 16.5 you can edit photos and videos: everything happens on your phone and no file is sent.</p>
 
       <h3>Encryption in transit</h3>
       <p>Network communications performed by the app with the services it uses are transmitted through encrypted connections in transit.</p>
